@@ -1,0 +1,3 @@
+_pynache_
+*.egg-info/
+.venv/
